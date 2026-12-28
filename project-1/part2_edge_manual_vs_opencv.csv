@@ -1,0 +1,7 @@
+Input,Filter,Mean absolute difference,Max difference
+Original,Sobel,0.0,0
+Original,Laplacian,0.0,0
+Salt & Pepper,Sobel,0.0,0
+Salt & Pepper,Laplacian,0.0,0
+After median,Sobel,0.0,0
+After median,Laplacian,0.0,0

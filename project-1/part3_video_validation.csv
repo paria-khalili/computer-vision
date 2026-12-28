@@ -1,0 +1,4 @@
+File,Frames,FPS,Width,Height,Same width/height,Same FPS,Same decoded count,Decoded frames,Valid frame count
+noisy_video.mp4,450,30.0,1280,720,True,True,True,450,True
+filtered_video_1.mp4,450,30.0,1280,720,True,True,True,450,True
+filtered_video_2.mp4,450,30.0,1280,720,True,True,True,450,True
