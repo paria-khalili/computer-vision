@@ -1,0 +1,37 @@
+image,template,top1,confidence,correct
+01_tabby_cat.jpg,photo,tabby cat,0.9923017024993896,True
+01_tabby_cat.jpg,close_up,tabby cat,0.993611752986908,True
+01_tabby_cat.jpg,natural_scene,tabby cat,0.990627646446228,True
+02_golden_retriever.jpg,photo,golden retriever,0.9998518228530884,True
+02_golden_retriever.jpg,close_up,golden retriever,0.9999070167541504,True
+02_golden_retriever.jpg,natural_scene,golden retriever,0.9992768168449402,True
+03_sports_car.jpg,photo,sports car,0.999225378036499,True
+03_sports_car.jpg,close_up,sports car,0.9995064735412598,True
+03_sports_car.jpg,natural_scene,sports car,0.9971320629119873,True
+04_coffee_mug.jpg,photo,coffee mug,0.9963399171829224,True
+04_coffee_mug.jpg,close_up,coffee mug,0.9972973465919495,True
+04_coffee_mug.jpg,natural_scene,coffee mug,0.9854308366775513,True
+05_laptop.jpg,photo,laptop computer,0.8800671100616455,True
+05_laptop.jpg,close_up,laptop computer,0.8540447950363159,True
+05_laptop.jpg,natural_scene,laptop computer,0.9272520542144775,True
+06_zebra.jpg,photo,zebra,0.9999868869781494,True
+06_zebra.jpg,close_up,zebra,0.9999507665634155,True
+06_zebra.jpg,natural_scene,zebra,0.9998356103897095,True
+07_pizza.jpg,photo,pizza,0.9997329115867615,True
+07_pizza.jpg,close_up,pizza,0.9997803568840027,True
+07_pizza.jpg,natural_scene,pizza,0.9994754195213318,True
+08_daisy.jpg,photo,daisy,0.9999338388442993,True
+08_daisy.jpg,close_up,daisy,0.999869704246521,True
+08_daisy.jpg,natural_scene,daisy,0.9996379613876343,True
+09_monarch_butterfly.jpg,photo,monarch butterfly,0.9995255470275879,True
+09_monarch_butterfly.jpg,close_up,monarch butterfly,0.9986140727996826,True
+09_monarch_butterfly.jpg,natural_scene,monarch butterfly,0.9988277554512024,True
+10_airliner.jpg,photo,airliner,0.9996138215065002,True
+10_airliner.jpg,close_up,airliner,0.9995834231376648,True
+10_airliner.jpg,natural_scene,airliner,0.9994428753852844,True
+11_banana.jpg,photo,banana,0.9999426603317261,True
+11_banana.jpg,close_up,banana,0.9999170303344727,True
+11_banana.jpg,natural_scene,banana,0.9999492168426514,True
+12_strawberry.jpg,photo,strawberry,0.999969482421875,True
+12_strawberry.jpg,close_up,strawberry,0.9999619722366333,True
+12_strawberry.jpg,natural_scene,strawberry,0.9999134540557861,True
