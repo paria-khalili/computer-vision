@@ -1,0 +1,4 @@
+image,matched,mean_iou,only_maskrcnn,only_yolo
+Image 1,3,0.9367393170777518,"{'car': 1, 'motorcycle': 1}",{}
+Image 2,9,0.8342322827349099,{'car': 2},{}
+Image 5,5,0.8641235406250208,"{'boat': 2, 'person': 1}",{}

@@ -1,0 +1,9 @@
+kind,model,degraded,matched_degraded,restored,matched_restored
+noise,Mask R-CNN,9,9,9,9
+noise,YOLOv8m-seg,8,8,8,8
+blur,Mask R-CNN,3,3,3,3
+blur,YOLOv8m-seg,5,3,4,3
+dark,Mask R-CNN,10,10,12,11
+dark,YOLOv8m-seg,9,9,10,9
+jpeg,Mask R-CNN,7,6,12,10
+jpeg,YOLOv8m-seg,8,7,8,8

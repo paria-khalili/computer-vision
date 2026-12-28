@@ -1,0 +1,5 @@
+model,original,gaussian_blur,brightness_low,contrast_low,gaussian_noise,grayscale,occlusion,downscale
+CLIP ViT-B/32,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9166666666666666
+MobileNetV3-Large,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9166666666666666
+ResNet50,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9166666666666666
+ViT-B/16,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9166666666666666

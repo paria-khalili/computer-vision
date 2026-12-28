@@ -1,0 +1,4 @@
+,architecture,params (M),latency (s/image),AP@0.50,AP@0.75,mAP@0.50:0.95,AP-small,detections on hard images @0.5
+Faster R-CNN,two-stage (RPN + RoI head),43.7,0.155,0.628,0.419,0.394,0.28,21
+YOLOv8n,"one-stage, anchor-free",3.2,0.021,0.485,0.308,0.285,0.066,5
+DETR,"transformer, set prediction",41.5,0.124,0.627,0.431,0.394,0.163,34
