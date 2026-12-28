@@ -1,42 +1,39 @@
-[README.md](https://github.com/user-attachments/files/36925403/README.md)
-# Evaluating Pretrained Vision Models: Classification, Detection, and Segmentation
+# Section 1: Image Classification
 
-This project compares 14 pretrained deep learning models on four core computer vision tasks. No model was trained or fine-tuned. The goal was to measure how the models behave in practice: how accurate, robust, and fast they are, and where and why they fail.
+This section compares four pretrained image classifiers on accuracy, robustness, speed, and explainability.
 
-It was the third mini-project of the *Fundamentals of Computer Vision* course at the University of Tehran (Fall 2026).
+**Models:** ResNet50, MobileNetV3-Large, ViT-B/16 (ImageNet weights), and CLIP ViT-B/32 (OpenAI weights, zero-shot)
 
-## Sections
+**Data:** 12 course images (one per class) and 12 new images from Wikimedia Commons, used as a held-out set
 
-| Section | Task | Models |
-|---|---|---|
-| [1](section-1-image-classification) | Image classification | ResNet50, MobileNetV3-Large, ViT-B/16, CLIP ViT-B/32 |
-| [2](section-2-object-detection) | Object detection | Faster R-CNN, YOLOv8n, YOLOv8s, DETR |
-| [3](section-3-semantic-segmentation) | Semantic segmentation | U-Net, DeepLabV3, SegFormer-B0 |
-| [4](section-4-instance-segmentation) | Instance and panoptic segmentation | Mask R-CNN, YOLOv8m-seg, Mask2Former |
+## What Was Done
 
-Each folder contains the executed notebook, the results as CSV files, and a short README. The full report is available as a [PDF (in Persian)](report.pdf).
+- Classified all images in two settings: the original label space of each model, and a shared 12-class space for a fair comparison
+- Tested robustness to seven image corruptions, including blur, noise, low light, occlusion, and downscaling
+- Measured inference time, model size, and number of parameters on a Tesla T4 GPU
+- Visualised model decisions with Grad-CAM (CNNs) and Attention Rollout (ViT)
+- Studied the effect of prompt wording on CLIP and of input resolution on ResNet50
 
-## Key Findings
+## Results
 
-- **Clean accuracy does not show robustness.** All four classifiers were 100% correct on the 12 clean images. After strong downscaling, the 1000-class accuracy of MobileNetV3 fell to 58.3%.
-- **Speed and accuracy trade off in detection.** YOLOv8n was about 7 times faster than Faster R-CNN (0.021 s vs. 0.155 s per image), but its mAP was lower (0.285 vs. 0.394).
-- **The choice of metric can change the ranking.** In semantic segmentation, U-Net was best when pixels were pooled over all images, while DeepLabV3 was best when IoU was averaged per image.
-- **Semantic masks cannot count objects reliably.** In a traffic scene, Mask R-CNN found 11 cars, but the semantic mask had only 3 connected regions.
+| Model | Mean accuracy under corruption | Held-out accuracy (native) | Held-out accuracy (12 classes) | Latency (ms) | Parameters (M) |
+|---|---|---|---|---|---|
+| ResNet50 | 94.0% | 50.0% | 91.7% | 6.95 | 25.6 |
+| MobileNetV3-Large | 86.9% | 50.0% | 100% | 6.68 | 5.5 |
+| ViT-B/16 | 90.5% | 50.0% | 100% | 12.92 | 86.6 |
+| CLIP ViT-B/32 | 98.8%* | 100%* | 100% | 6.30 | 151.3 |
 
-![Input image, Mask R-CNN, and YOLOv8m-seg results on a traffic scene](section-4-instance-segmentation/figures/instance_comparison.jpg)
+*\*CLIP always chooses among 12 text labels, while the other models choose among 1000 ImageNet classes. These values are therefore not directly comparable.*
 
-## Methods
+![Accuracy change under each corruption](figures/robustness.jpg)
 
-- **Evaluation:** top-1 and top-5 accuracy, IoU, precision, recall, COCO mAP, and pixel accuracy
-- **Robustness:** controlled blur, noise, low light, low contrast, occlusion, low resolution, and JPEG compression
-- **Explainability:** Grad-CAM and Attention Rollout
-- **Classical methods:** CLAHE, denoising, Watershed, and Gaussian Mixture Models
-- **Benchmarking:** inference time, model size, and number of parameters on an NVIDIA Tesla T4 GPU
+## Main Observations
 
-**Tools:** Python, PyTorch, Torchvision, Hugging Face Transformers, Ultralytics, OpenCLIP, OpenCV, scikit-learn, pycocotools
+- All models were 100% correct on the clean images, but in their native label spaces they reacted differently to corruption. Downscaling caused the largest drop. In the shared 12-class setting, all four models gave the same accuracy.
+- High confidence does not mean a correct prediction. MobileNetV3 labelled a sports car as a cab with 62.2% confidence.
+- Many held-out errors were between very similar classes, such as *tabby* and *tiger cat*, or *notebook* and *laptop*.
+- Models can reach the same answer from different image regions. ResNet50 focused on the face of the cat, while the strongest ViT attention was in the background.
 
-## Limitations
+![Grad-CAM for ResNet50](figures/gradcam_resnet50.jpg)
 
-The test sets are small (6 to 12 images per section), so the results describe these images and are not general rankings of the models.
-
-
+![Attention Rollout for ViT-B/16](figures/attention_rollout_vit.jpg)
