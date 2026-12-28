@@ -1,0 +1,32 @@
+{
+  "created": "2026-12-02T23:09:57",
+  "config_sha256": "f3c2e17cc5bc4de18f1ff5bbdcf9653291375e5ad5203fca244ce9a3c1581122",
+  "prediction_file_sha256": {
+    "baseline/string_predictions.csv": "3905644de000fdffcc27fb69fe6090396ebf4e31b79e4ee2c88bd511cd79667e",
+    "path_A/string_predictions.csv": "b4e01684cdf5394b187eee69ef35022566fe6d1a6bffa2371c78c8b48df1299a",
+    "path_B/string_predictions.csv": "02d72c789e30979460e477d1aea40a70d26f8f62dc7c1d6aae62a82d48cc5afa"
+  },
+  "label_access_before_eval_unlock": [
+    [
+      "2026-12-02T23:09:33",
+      "labels.csv",
+      [
+        "dev"
+      ]
+    ],
+    [
+      "2026-12-02T23:09:50",
+      "annotations",
+      [
+        "dev"
+      ]
+    ],
+    [
+      "2026-12-02T23:09:56",
+      "labels.csv",
+      [
+        "dev"
+      ]
+    ]
+  ]
+}

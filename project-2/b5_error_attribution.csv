@@ -1,0 +1,21 @@
+sample_id,split,reference,pipeline,pipeline_d,ref_mask,ref_mask_d,oracle,oracle_d,box_P/R,attribution
+S001,dev,1440,I440,1,I440,1,I440,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S002,dev,M3538,M3538,0,M3538,0,M3538,0,1.00/1.00,correct
+S003,eval,0.37,0.87,1,0.87,1,0.87,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S004,eval,7.8/3.9,7.8/8.9,1,7.8/8.9,1,7.8/8.9,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S005,eval,6K674BE,6K674BE,0,6K674BE,0,6K674BE,0,1.00/1.00,correct
+S006,dev,RGZESD,RGZESD,0,RGZESD,0,RGZESD,0,1.00/1.00,correct
+S007,eval,TEFC,TEFC,0,TEFC,0,TEFC,0,1.00/1.00,correct
+S008,eval,1725,J725,1,J725,1,J725,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S009,eval,2018,2O18,1,2O18,1,2O18,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S010,dev,220/380,220/380,0,220/380,0,220/380,0,1.00/1.00,correct
+S011,eval,TH80B4,TH80B4,0,TH80B4,0,TH80B4,0,1.00/1.00,correct
+S012,dev,6308-ZZ,63O8-ZZ,1,63O8-ZZ,1,63O8-ZZ,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S013,eval,IP66,IPII,2,IPII,2,IPII,2,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S014,eval,180W,I80W,1,I80W,1,I80W,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S015,eval,"1,50","J,50",1,"J,50",1,"J,50",1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S016,eval,MY8024,MY8O24,1,MY8O24,1,MY8O24,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S017,eval,280M4,280M4,0,280M4,0,280M4,0,1.00/1.00,correct
+S018,eval,1475,1475,0,1475,0,1475,0,1.00/1.00,correct
+S019,eval,1460,J460,1,J460,1,J460,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)
+S020,eval,184T,J84T,1,J84T,1,J84T,1,1.00/1.00,template mismatch (boxes correct; same chars also fail on oracle crops)

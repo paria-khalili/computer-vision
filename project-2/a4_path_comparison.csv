@@ -1,0 +1,10 @@
+path,config,selected,split,n,exact_accuracy,cer,seg_precision,seg_recall,count_agreement,failures,edit_distance_sum,reference_chars
+baseline,baseline,,dev,5,0.6,0.06896551724137931,1.0,1.0,1.0,0,2,29
+baseline,baseline,,eval,15,0.26666666666666666,0.16901408450704225,1.0,1.0,1.0,0,12,71
+baseline,baseline,,all,20,0.35,0.14,1.0,1.0,1.0,0,14,100
+A,A:switch3_d20,<-- selected on dev,dev,5,0.6,0.06896551724137931,1.0,1.0,1.0,0,2,29
+A,A:switch3_d20,<-- selected on dev,eval,15,0.3333333333333333,0.15492957746478872,1.0,1.0,1.0,0,11,71
+A,A:switch3_d20,<-- selected on dev,all,20,0.4,0.13,1.0,1.0,1.0,0,13,100
+B,B:gauss0.6_us1_stno,,dev,5,0.4,0.10344827586206896,1.0,1.0,1.0,0,3,29
+B,B:gauss0.6_us1_stno,,eval,15,0.26666666666666666,0.18309859154929578,1.0,1.0,1.0,0,13,71
+B,B:gauss0.6_us1_stno,,all,20,0.3,0.16,1.0,1.0,1.0,0,16,100
