@@ -39,6 +39,4 @@ Each folder contains the executed notebook, the results as CSV files, and a shor
 
 The test sets are small (6 to 12 images per section), so the results describe these images and are not general rankings of the models.
 
-## Authors and Acknowledgements
 
-This was a two-person project by **Paria Khalili** and **Maryam Zolghadr**. The course provided the starter notebooks and most of the test images. Claude (Anthropic) was used as an AI assistant for coding and for drafting the report.
