@@ -1,0 +1,4 @@
+model,GT,detections@0.5,TP,FN
+Faster R-CNN,31,21,13,18
+YOLOv8n,31,5,5,26
+DETR,31,34,13,18
