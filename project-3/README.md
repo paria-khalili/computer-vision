@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36925277/README.md)
-
+[README.md](https://github.com/user-attachments/files/36925403/README.md)
 # Evaluating Pretrained Vision Models: Classification, Detection, and Segmentation
 
 This project compares 14 pretrained deep learning models on four core computer vision tasks. No model was trained or fine-tuned. The goal was to measure how the models behave in practice: how accurate, robust, and fast they are, and where and why they fail.
@@ -15,7 +14,7 @@ It was the third mini-project of the *Fundamentals of Computer Vision* course at
 | [3](section-3-semantic-segmentation) | Semantic segmentation | U-Net, DeepLabV3, SegFormer-B0 |
 | [4](section-4-instance-segmentation) | Instance and panoptic segmentation | Mask R-CNN, YOLOv8m-seg, Mask2Former |
 
-Each folder contains the executed notebook, the results as CSV files, and a short README. The full report (PDF, in Persian) is in this folder.
+Each folder contains the executed notebook, the results as CSV files, and a short README. The full report is available as a [PDF (in Persian)](report.pdf).
 
 ## Key Findings
 
